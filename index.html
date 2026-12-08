@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resumen Integrador del Curso: Análisis de Datos — Yaquelin Llashag</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navegación fija -->
+  <nav class="navbar" aria-label="Navegación principal">
+    <div class="nav-container">
+      <a class="nav-brand" href="#inicio">
+        <img src="assets/logo-utp.jpg" alt="Logo UTP" class="nav-logo">
+        <span>Análisis de Datos</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#unidad-1">Unidad 1</a></li>
+        <li><a href="#unidad-2">Unidad 2</a></li>
+        <li><a href="#unidad-3">Unidad 3</a></li>
+        <li><a href="#unidad-4">Unidad 4</a></li>
+        <li><a href="#conclusion">Conclusión</a></li>
+        <li><a class="nav-cta" href="resumen-curso.pdf" target="_blank" rel="noopener">Ver PDF</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Portada moderna -->
+  <header id="inicio" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-badges">
+          <span class="badge badge-accent">UTP · Contabilidad</span>
+          <span class="badge">Sección 38016</span>
+          <span class="badge">Código 10000040CF</span>
+        </div>
+        <h1>Resumen Integrador del Curso: Análisis de Datos</h1>
+        <p class="hero-lead">
+          Síntesis práctica e interactiva de las cuatro unidades del curso: programación en Python, manipulación y limpieza de datos con NumPy y Pandas, visualización estadística con Matplotlib y Seaborn, y diseño de paneles ejecutivos en Google Looker Studio.
+        </p>
+        <div class="student-card">
+          <div>
+            <span class="meta-kicker">Estudiante</span>
+            <strong>Yaquelin Rosmery Llashag Padilla</strong>
+          </div>
+          <div>
+            <span class="meta-kicker">Curso y Sección</span>
+            <strong>Análisis de Datos · Sección 38016</strong>
+          </div>
+          <div>
+            <span class="meta-kicker">Docente</span>
+            <strong>Jhon Edward Requejo Mejía</strong>
+          </div>
+          <div>
+            <span class="meta-kicker">Periodo</span>
+            <strong>Ciclo Agosto 2026</strong>
+          </div>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="resumen-curso.pdf" target="_blank" rel="noopener">Descargar resumen en PDF</a>
+          <a class="btn btn-outline" href="#unidad-1">Explorar unidades</a>
+        </div>
+      </div>
+
+      <aside class="hero-summary" aria-label="Ruta del curso">
+        <h2>Ruta de Aprendizaje</h2>
+        <ol class="roadmap">
+          <li><strong>Unidad 1 · Semanas 1–4</strong><span>Python, Colab, JupyterLab y VS Code</span></li>
+          <li><strong>Unidad 2 · Semanas 5–8</strong><span>NumPy, Pandas en Google Colab y VS Code</span></li>
+          <li><strong>Unidad 3 · Semanas 9–12</strong><span>Matplotlib, Seaborn y personalización</span></li>
+          <li><strong>Unidad 4 · Semanas 13–18</strong><span>Google Looker Studio y dashboards KPI</span></li>
+        </ol>
+      </aside>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- UNIDAD 1 -->
+    <section id="unidad-1" class="unit-section">
+      <div class="section-header">
+        <span class="unit-tag">Unidad 1 · Semanas 1 a 4</span>
+        <h2>Introducción al lenguaje de programación Python</h2>
+        <p class="unit-intro">
+          Fundamentos de programación orientados a la analítica de datos y la automatización de cálculos contables en entornos interactivos.
+        </p>
+      </div>
+
+      <div class="cards-grid">
+        <article class="concept-card">
+          <h3>Entornos y lenguaje Python</h3>
+          <p>Python es un lenguaje interpretado, de alto nivel y enfocado en la legibilidad. Se trabajó con <strong>Google Colab</strong> en la nube, <strong>JupyterLab</strong> y <strong>Visual Studio Code</strong>.</p>
+        </article>
+        <article class="concept-card">
+          <h3>Variables, tipos y operadores</h3>
+          <p>Almacenamiento con <code>=</code>, tipos <code>int</code>, <code>float</code>, <code>str</code>, <code>bool</code> y <code>list</code>, operadores aritméticos, de comparación y lógicos, además de <code>input()</code> y <code>print()</code> con <em>f-strings</em>.</p>
+        </article>
+        <article class="concept-card">
+          <h3>Estructuras de control</h3>
+          <p>Toma de decisiones mediante <code>if</code>, <code>if-else</code> e <code>if-elif-else</code>, y automatización iterativa con bucles <code>for</code> (<code>range()</code> y listas) y <code>while</code> (<code>break</code>).</p>
+        </article>
+        <article class="concept-card">
+          <h3>Funciones y modularidad</h3>
+          <p>Definición de bloques reutilizables con <code>def</code> y <code>return</code>, conversiones (<code>int</code>, <code>float</code>, <code>str</code>, <code>len</code>, <code>type</code>) e importación de archivos <code>.py</code> propios.</p>
+        </article>
+      </div>
+
+      <div class="tools-strip">
+        <span class="tools-label">Herramientas:</span>
+        <span class="pill">Python 3</span>
+        <span class="pill">Google Colab</span>
+        <span class="pill">JupyterLab</span>
+        <span class="pill">Visual Studio Code</span>
+      </div>
+
+      <div class="code-panel">
+        <div class="code-header">
+          <span>Ejemplo práctico · Cálculo de IGV (18%) y clasificación contable</span>
+          <button class="copy-btn" data-copy="code-u1" type="button">Copiar código</button>
+        </div>
+        <pre id="code-u1"><code>def evaluar_comprobante(base):
+    total = round(base * 1.18, 2)
+    estado = "Revisión gerencial" if total >= 5000 else "Aprobación regular"
+    return total, estado
+
+montos = [1800.0, 4500.0, 6200.0]
+for idx, base in enumerate(montos, start=1):
+    total, estado = evaluar_comprobante(base)
+    print(f"Factura #{idx}: Total S/ {total:.2f} -> {estado}")</code></pre>
+        <div class="result-bar">
+          <strong>Resultado:</strong> Factura #1: S/ 2,124.00 (Aprobación regular) · Factura #2: S/ 5,310.00 (Revisión gerencial) · Factura #3: S/ 7,316.00 (Revisión gerencial).
+        </div>
+      </div>
+    </section>
+
+    <!-- UNIDAD 2 -->
+    <section id="unidad-2" class="unit-section">
+      <div class="section-header">
+        <span class="unit-tag">Unidad 2 · Semanas 5 a 8</span>
+        <h2>Manipulación de Datos con Python</h2>
+        <p class="unit-intro">
+          Carga, limpieza y transformación de tablas reales en CSV y Excel usando NumPy y Pandas para garantizar información contable confiable.
+        </p>
+      </div>
+
+      <div class="cards-grid">
+        <article class="concept-card">
+          <h3>Librería NumPy</h3>
+          <p>Arreglos N-dimensionales (<code>ndarray</code>) con indexación, <em>slicing</em> 1D/2D, operaciones aritméticas vectorizadas, funciones universales (<em>ufuncs</em>) y cálculos estadísticos rápidos.</p>
+        </article>
+        <article class="concept-card">
+          <h3>Series y DataFrames</h3>
+          <p>Estructuras tabulares de <strong>Pandas</strong> para organizar registros, leer/exportar archivos Excel y CSV, y seleccionar columnas o filas con <code>iloc</code>.</p>
+        </article>
+        <article class="concept-card">
+          <h3>Limpieza de datos</h3>
+          <p>Detección y tratamiento de valores nulos (<code>isnull</code>, <code>notnull</code>, <code>dropna</code>, <code>fillna</code>), eliminación de duplicados (<code>drop_duplicates</code>) y control de atípicos.</p>
+        </article>
+        <article class="concept-card">
+          <h3>Transformación y agregación</h3>
+          <p>Filtrado simple y múltiple, agrupaciones con <code>groupby()</code> (<code>sum</code>, <code>mean</code>, <code>median</code>, <code>max</code>) y creación de columnas derivadas (márgenes y fechas de vencimiento).</p>
+        </article>
+      </div>
+
+      <div class="tools-strip">
+        <span class="tools-label">Librerías y métodos:</span>
+        <span class="pill">NumPy</span>
+        <span class="pill">Pandas</span>
+        <span class="pill">read_excel / read_csv</span>
+        <span class="pill">fillna / dropna</span>
+        <span class="pill">drop_duplicates</span>
+        <span class="pill">groupby</span>
+      </div>
+
+      <div class="code-panel">
+        <div class="code-header">
+          <span>Ejemplo práctico · Limpieza, filtrado y agregación de inventario</span>
+          <button class="copy-btn" data-copy="code-u2" type="button">Copiar código</button>
+        </div>
+        <pre id="code-u2"><code>import pandas as pd
+
+productos = pd.read_excel("productos_abarrotes.xlsx").drop_duplicates()
+productos["precio"] = productos["precio"].fillna(productos["precio"].median())
+productos["precio_venta"] = round(productos["precio"] * 1.20, 2)
+
+filtro = productos[(productos["marca"] == "Don Vittorio") & (productos["precio"] > 40)]
+resumen_marca = productos.groupby("marca", as_index=False).agg(
+    stock_total=("unidades", "sum"),
+    precio_promedio=("precio_venta", "mean")
+)</code></pre>
+      </div>
+
+      <figure class="chart-card">
+        <img src="assets/grafico-unidad2.png" alt="Gráfico horizontal de stock total por marca obtenido con Pandas">
+        <figcaption>Resumen visual del stock total por marca obtenido tras la limpieza y agregación en Pandas.</figcaption>
+      </figure>
+    </section>
+
+    <!-- UNIDAD 3 -->
+    <section id="unidad-3" class="unit-section">
+      <div class="section-header">
+        <span class="unit-tag">Unidad 3 · Semanas 9 a 12</span>
+        <h2>Visualización de Datos con Python</h2>
+        <p class="unit-intro">
+          Representación gráfica de tendencias, distribuciones y correlaciones mediante Matplotlib y Seaborn con personalización profesional.
+        </p>
+      </div>
+
+      <div class="cards-grid">
+        <article class="concept-card">
+          <h3>Gráficos base en Matplotlib</h3>
+          <p>Creación de gráficos de líneas (<code>plot</code>), barras (<code>bar</code>), dispersión (<code>scatter</code>) y circular (<code>pie</code>), con títulos, ejes (<code>xlabel</code>, <code>ylabel</code>) y exportación con <code>savefig(dpi=300)</code>.</p>
+        </article>
+        <article class="concept-card">
+          <h3>Estilos y DataFrames</h3>
+          <p>Uso de estilos predefinidos (<code>plt.style.use('ggplot')</code>), códigos hexadecimales de color y generación directa de gráficos desde DataFrames de Pandas.</p>
+        </article>
+        <article class="concept-card">
+          <h3>Visualización estadística (Seaborn)</h3>
+          <p>Análisis de distribuciones con <code>histplot(kde=True)</code>, <code>boxplot</code> y <code>violinplot</code>; correlaciones con <code>heatmap(annot=True)</code> y <code>pairplot</code>.</p>
+        </article>
+        <article class="concept-card">
+          <h3>Personalización comunicativa</h3>
+          <p>Etiquetas de datos con <code>plt.text()</code>, leyendas claras con <code>plt.legend()</code> y paletas cromáticas (<code>viridis</code>, <code>coolwarm</code>, <code>pastel</code>) con <code>hue</code>.</p>
+        </article>
+      </div>
+
+      <div class="tools-strip">
+        <span class="tools-label">Librerías:</span>
+        <span class="pill">Matplotlib (pyplot)</span>
+        <span class="pill">Seaborn</span>
+        <span class="pill">plt.savefig()</span>
+        <span class="pill">Paletas cromáticas</span>
+      </div>
+
+      <div class="code-panel">
+        <div class="code-header">
+          <span>Ejemplo práctico · Gráfico comparativo trimestral personalizado</span>
+          <button class="copy-btn" data-copy="code-u3" type="button">Copiar código</button>
+        </div>
+        <pre id="code-u3"><code>import matplotlib.pyplot as plt
+import seaborn as sns
+
+sns.set_theme(style="whitegrid")
+fig, ax = plt.subplots(figsize=(6.8, 2.55))
+ax.bar(x - 0.17, empresa_a, width=0.34, label="Empresa A (miles S/)", color="#0F2744")
+ax.bar(x + 0.17, empresa_b, width=0.34, label="Empresa B (miles S/)", color="#0284C7")
+ax.set_title("Ventas Trimestrales Comparadas — Matplotlib y Seaborn")
+ax.set_ylabel("Miles de soles (S/)")
+ax.legend(frameon=False)
+plt.savefig("ventas_trimestrales.png", dpi=300, bbox_inches="tight")</code></pre>
+      </div>
+
+      <figure class="chart-card">
+        <img src="assets/grafico-unidad3.png" alt="Gráfico comparativo trimestral de ventas generado con Matplotlib">
+        <figcaption>Gráfico generado con Matplotlib aplicando colores corporativos, etiquetas de valor y leyenda superior.</figcaption>
+      </figure>
+    </section>
+
+    <!-- UNIDAD 4 -->
+    <section id="unidad-4" class="unit-section">
+      <div class="section-header">
+        <span class="unit-tag">Unidad 4 · Semanas 13 a 18</span>
+        <h2>Creación de informes y paneles de datos</h2>
+        <p class="unit-intro">
+          Diseño de informes interactivos y dashboards empresariales en Google Looker Studio para el seguimiento de KPIs financieros y operativos.
+        </p>
+      </div>
+
+      <div class="cards-grid">
+        <article class="concept-card">
+          <h3>Entorno Google Looker Studio</h3>
+          <p>Plataforma gratuita en la nube para construir reportes interactivos conectados a <strong>Google Sheets</strong> y archivos Excel/CSV accesibles desde cualquier navegador.</p>
+        </article>
+        <article class="concept-card">
+          <h3>Transformaciones de datos</h3>
+          <p>Estandarización de formatos numéricos (<code>Cantidad * Precio Unitario</code>), limpieza de texto (unión, mayúsculas, recorte) y ajustes de fecha y tiempo.</p>
+        </article>
+        <article class="concept-card">
+          <h3>Campos calculados y CASE</h3>
+          <p>Creación de nuevas métricas y dimensiones derivadas dentro de la fuente de datos, incluyendo clasificaciones condicionales mediante <code>CASE WHEN</code>.</p>
+        </article>
+        <article class="concept-card">
+          <h3>Dashboards y controles</h3>
+          <p>Integración de cuadros de resultados (KPIs contables), tendencias, tablas comparativas, selectores de fechas y listas desplegables interactivas.</p>
+        </article>
+      </div>
+
+      <div class="tools-strip">
+        <span class="tools-label">Herramientas:</span>
+        <span class="pill">Google Looker Studio</span>
+        <span class="pill">Google Sheets</span>
+        <span class="pill">Campos calculados (CASE)</span>
+        <span class="pill">Filtros interactivos</span>
+      </div>
+
+      <div class="code-panel">
+        <div class="code-header">
+          <span>Ejemplo práctico · Campo calculado condicional en Looker Studio</span>
+          <button class="copy-btn" data-copy="code-u4" type="button">Copiar fórmula</button>
+        </div>
+        <pre id="code-u4"><code>CASE
+  WHEN (Ingresos - Gastos) / Ingresos >= 0.30 THEN "Margen Óptimo"
+  WHEN (Ingresos - Gastos) / Ingresos >= 0.15 THEN "Margen Moderado"
+  ELSE "Margen Bajo"
+END</code></pre>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Bloque del Dashboard</th>
+              <th>Componente en Looker Studio</th>
+              <th>Aplicación en gestión empresarial</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Indicadores clave</strong></td><td>Cuadros de resultados (Scorecards)</td><td>Resumen instantáneo de ingresos, gastos operativos y margen (%).</td></tr>
+            <tr><td><strong>Evolución temporal</strong></td><td>Gráfico de líneas por periodo</td><td>Detección de estacionalidad y desviaciones presupuestales.</td></tr>
+            <tr><td><strong>Comparación</strong></td><td>Barras y tabla resumen</td><td>Evaluación de productos, sedes o áreas por valor total de venta.</td></tr>
+            <tr><td><strong>Exploración</strong></td><td>Selector de fechas y listas de filtro</td><td>Consulta dinámica por trimestre o categoría sin alterar los datos.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- CONCLUSIÓN PERSONAL -->
+    <section id="conclusion" class="unit-section">
+      <div class="section-header">
+        <span class="unit-tag">Cierre Integrador</span>
+        <h2>Conclusión personal</h2>
+      </div>
+      <div class="conclusion-card">
+        <p>
+          Este curso me permitió comprender que la programación y el análisis de datos son herramientas muy útiles para fortalecer mi trabajo en el área de Contabilidad. Aunque al inicio aprender Python representó un reto, la práctica constante con Google Colab y Visual Studio Code me ayudó a desarrollar nuevas habilidades y a ganar mayor confianza.
+        </p>
+        <p style="margin-top: 0.75rem;">
+          A lo largo de las unidades aprendí a utilizar Pandas para organizar y limpiar información, Matplotlib y Seaborn para visualizar datos con claridad, y Google Looker Studio para crear paneles interactivos que facilitan el análisis y la toma de decisiones.
+        </p>
+        <p style="margin-top: 0.75rem;">
+          Lo más importante es que ya estoy aplicando estos conocimientos en mi entorno laboral, optimizando tareas, mejorando la presentación de la información y reduciendo procesos repetitivos. Me llevo de este curso herramientas prácticas que aportan valor real a mi trabajo y me motivan a seguir aprendiendo y creciendo profesionalmente.
+        </p>
+      </div>
+
+      <div class="references-box">
+        <h3>Referencias bibliográficas</h3>
+        <ul>
+          <li>Hinojosa Gutiérrez, Á. (2015). <em>Python paso a paso</em>. RA-MA Editorial.</li>
+          <li>Ortega Candel, J. M. (2024). <em>Ingeniería de datos: diseño, implementación y optimización de flujos de datos en Python</em>. RA-MA Editorial.</li>
+          <li>Universidad Tecnológica del Perú (UTP). (2026). <em>Sílabo y materiales de clase del curso Análisis de Datos (10000040CF) — 2026 Ciclo 2 Agosto</em>. Carrera de Contabilidad.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <p><strong>Yaquelin Rosmery Llashag Padilla</strong> · Análisis de Datos (Sección 38016) · UTP</p>
+      <a href="resumen-curso.pdf" target="_blank" rel="noopener">Abrir resumen completo en PDF &rarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
